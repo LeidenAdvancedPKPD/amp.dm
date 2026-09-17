@@ -60,6 +60,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dfrm   <- data.frame(cat1 = c(rep(1:5,10),-999), 
                      cat2 = c(rep(letters[1:5],10),-999))
 check_cat(dfrm$cat1)

@@ -66,19 +66,20 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 session_tbl()
 #> \begingroup\footnotesize
 #> \begin{longtable}{lp{8cm}}
 #> \caption{Session info} \\ 
 #>   \toprule parameter & value \\ 
-#>   \midrule\endhead R version & R version 4.5.3 (2026-03-11) \\ 
+#>   \midrule\endhead R version & R version 4.6.1 (2026-06-24) \\ 
 #>   System & x86\_64-pc-linux-gnu \\ 
-#>   OS & Ubuntu 24.04.4 LTS \\ 
+#>   OS & Ubuntu 24.04.5 LTS \\ 
 #>   Base packages & stats, graphics, grDevices, utils, datasets, methods, base \\ 
 #>   Other packages & amp.dm (0.2.1) \\ 
 #>   Logged in User & runner \\ 
-#>   Machine & runnervmrg6be \\ 
-#>   Time & 2026-03-31 07:53:05.595347 \\ 
+#>   Machine & runnervmlun5p \\ 
+#>   Time & 2026-09-17 12:30:22.392656 \\ 
 #>   \hline
 #> \end{longtable}
 #> \endgroup

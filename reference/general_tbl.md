@@ -98,6 +98,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 general_tbl(head(Theoph))
 #> \begin{longtable}{lrrrr}
 #> \caption{General table} \\ 

@@ -32,6 +32,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dfrm <- data.frame(a = 1:10, b = c(1:9,50))
 flag_outliers(dfrm$a)
 #>  [1] 0 0 0 0 0 0 0 0 0 0

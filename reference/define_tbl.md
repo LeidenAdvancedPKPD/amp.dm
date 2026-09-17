@@ -75,6 +75,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 xmpl   <- system.file("example/Attr.Template.xlsx",package = "amp.dm")
 attrl  <- attr_xls(xmpl)
 define_tbl(attrl)

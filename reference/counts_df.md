@@ -86,6 +86,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 data("Theoph")
 Theoph$trt <- ifelse(as.numeric(Theoph$Subject)<6,1,2)
 Theoph$sex <- ifelse(as.numeric(Theoph$Subject)<4,1,0)

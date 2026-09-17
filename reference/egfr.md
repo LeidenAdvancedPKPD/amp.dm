@@ -240,6 +240,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 # dataset with dummy numbers!
 crea <- data.frame(id=c(1,1,2),Scr=runif(3),SEX=c(1,1,0),AGE=runif(3),RACE=c(1,1,2))
 egfr(crea$Scr,crea$SEX,crea$AGE,crea$RACE, formula="CKD-EPI")

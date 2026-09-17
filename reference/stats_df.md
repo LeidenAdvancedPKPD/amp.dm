@@ -75,6 +75,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 stats_df(Theoph)
 #> \begingroup\footnotesize
 #> \begin{longtable}{p{2cm}p{1cm}p{1cm}p{4cm}p{1.7cm}p{1.7cm}p{0.8cm}p{1.3cm}}

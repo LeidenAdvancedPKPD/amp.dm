@@ -64,12 +64,13 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dfrm <- data.frame(id=c(1,1), dt=c(Sys.time(),Sys.time()+ 864120),
                    II=c(24,24),AMT=c(10,10))
 impute_dose(dfrm,"id","dt")
 #> ! Found unequal TAU values check before using results
 #>   id                  dt II AMT       type ADDL
-#> 1  1 2026-03-31 07:53:02 24  10   original   NA
-#> 2  1 2026-04-01 07:53:02 24  10 additional    8
-#> 3  1 2026-04-10 07:55:02 24  10   original   NA
+#> 1  1 2026-09-17 12:30:19 24  10   original   NA
+#> 2  1 2026-09-18 12:30:19 24  10 additional    8
+#> 3  1 2026-09-27 12:32:19 24  10   original   NA
 ```

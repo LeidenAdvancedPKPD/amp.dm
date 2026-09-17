@@ -59,6 +59,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dose  <- data.frame(Subject = unique(Theoph$Subject),
                     dose = sample(1:3,length(unique(Theoph$Subject)),
                                   replace = TRUE))

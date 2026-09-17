@@ -42,6 +42,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 plot_vars(Theoph)
 #> $`1`
 #> `stat_bin()` using `bins = 30`. Pick better value `binwidth`.

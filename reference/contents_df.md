@@ -69,6 +69,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 Theoph1 <-  subset(Theoph,Subject!=1)
 Theoph2 <-  subset(Theoph,Subject!=2)
 contents_df(c('Theoph1','Theoph2'),subject='Subject',ret='dfrm')

@@ -68,6 +68,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 chkf <- system.file("example/NM.theoph.V1.csv",package = "amp.dm")
 check_nmdata(chkf)
 #> \begingroup\footnotesize

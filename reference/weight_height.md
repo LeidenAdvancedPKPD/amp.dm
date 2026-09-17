@@ -133,6 +133,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 tmp <- data.frame(id=1,WT=runif(3,70,120),HT=runif(3,160,220))
 weight_height(wt=tmp$WT,ht=tmp$HT,type="bmi")
 #> [1] 29.12092 21.90432 20.51770

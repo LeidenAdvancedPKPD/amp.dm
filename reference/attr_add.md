@@ -54,6 +54,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 xmpl   <- system.file("example/Attr.Template.xlsx",package = "amp.dm")
 attrl  <- attr_xls(xmpl)
 data   <- read.csv(system.file("example/NM.theoph.V1.csv",package = "amp.dm"), na.strings = ".")

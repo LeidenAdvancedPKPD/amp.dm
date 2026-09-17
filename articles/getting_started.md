@@ -41,6 +41,7 @@ wrappers around existing functions but have additional options for
 logging. See below for the 3 main functions that are available
 
 ``` r
+
 library(dplyr)
 library(amp.dm)
 
@@ -54,6 +55,7 @@ dat  <- read_data(xmpl, comment="Read example data")
     ℹ Read in '/home/runner/work/_temp/Library/amp.dm/example/NM.theoph.V1.csv' which has 288 records and 19 variables
 
 ``` r
+
 # We can filter data with logging
 dat2 <- filterr(dat,STIME<2, comment = "remove time-points") %>%
   select(ID,STIME) %>% mutate(FLAG=1)
@@ -62,6 +64,7 @@ dat2 <- filterr(dat,STIME<2, comment = "remove time-points") %>%
     ℹ Filter applied with 168 record(s) deleted
 
 ``` r
+
 # We can also join with logging 
 dat3 <- left_joinr(dat2, dat, comment = "example join")
 ```
@@ -81,6 +84,7 @@ console. On top of this, all relevant information is saved in the
 package environment and can be shown using the `get_log` function:
 
 ``` r
+
 get_log()
 ```
 
@@ -108,6 +112,7 @@ variables derive from. This information can be used later on in the
 documentation, which is particularly useful for registration purposes
 
 ``` r
+
 cmnt("**Be aware** that *ID 1* is removed using `subset`")
 dat4 <- subset(dat,ID!=1, select=-BMI)
 
@@ -116,6 +121,7 @@ dat4$BMI <- dat4$WEIGHT/(dat4$HEIGHT)^2
 ```
 
 ``` r
+
 # Note it is easier to directly use inline code, e.g.: `r cmnt_print()` 
 cat(cmnt_print())
 ```
@@ -125,6 +131,7 @@ Assumptions and special attention:
 - **Be aware** that *ID 1* is removed using `subset`
 
 ``` r
+
 # This is also available in tabulation functions e.g. define_tbl
 get_log()$srce_nfo
 ```
@@ -186,6 +193,7 @@ when placed in a `rmarkdown` or `quarto` chunk (using the “asis”
 option), e.g.
 
 ``` r
+
 general_tbl(data.frame(result="this is a test"))
 ```
 

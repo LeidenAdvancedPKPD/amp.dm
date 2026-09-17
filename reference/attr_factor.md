@@ -57,6 +57,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dfrm <- data.frame(GENDER=rep(c(0,1),4),RESULT=rnorm(8))
 attr(dfrm$GENDER,'format')   <- c('0' = 'Male', '1' = 'Female')
 dfrm <- attr_factor(dfrm)

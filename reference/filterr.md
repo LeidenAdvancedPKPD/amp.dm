@@ -52,6 +52,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 # For full trace-ability of source data, no pipes  
 # are preferred 
 dat1 <- filterr(Theoph,Subject==1)

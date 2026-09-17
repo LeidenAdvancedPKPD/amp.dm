@@ -80,6 +80,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dat1 <- filterr(Theoph,Subject==1)
 #> ℹ Filter applied with 121 record(s) deleted
 dat2 <- Theoph |> filterr(Subject==2)

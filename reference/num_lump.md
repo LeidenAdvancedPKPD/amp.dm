@@ -65,6 +65,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dfrm <- data.frame(id = 1:30, cat = c(rep(1,8),rep(2,13), rep(3,4),rep(4,5)))
 num_lump(x=dfrm$cat, lumpcat=99, prop=0.15)
 #> ! Lumping performed but there are still categories < prop (99)

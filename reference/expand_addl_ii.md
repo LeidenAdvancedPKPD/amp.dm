@@ -43,6 +43,7 @@ Richard Hooijmaijers
 ## Examples
 
 ``` r
+
 dfrm <- data.frame(ID=c(1,1), TIME=c(0,12),II=c(12,0),ADDL=c(5,0),AMT=c(10,0),EVID=c(1,0))
 expand_addl_ii(dfrm,evid="EVID")
 #>   ID TIME AMT EVID
