@@ -93,6 +93,31 @@ test_that("counts_df correctly tabulates counts and frequencies",{
   expect_true(any(grepl("begin\\{longtable\\}",res)))
 })
 
+test_that("counts_df works when by is NULL",{
+  data("Theoph")
+
+  res <- counts_df(data=Theoph, by=NULL, id="Subject", ret="dfrm")
+  expect_equal(dim(res), c(1, 4))
+  expect_equal(names(res), c("Nobs", "PERCobs", "Nid", "PERCid"))
+  expect_equal(res$Nobs, nrow(Theoph))
+  expect_equal(res$PERCobs, 100)
+  expect_equal(res$Nid, length(unique(Theoph$Subject)))
+  expect_equal(res$PERCid, 100)
+
+  res_s2 <- counts_df(data=Theoph, by=NULL, id="Subject", style=2, ret="dfrm")
+  expect_equal(dim(res_s2), c(1, 2))
+  expect_equal(res_s2$Obs, paste0(nrow(Theoph), " (100%)"))
+  expect_equal(res_s2$Ids, paste0(length(unique(Theoph$Subject)), " (100%)"))
+
+  res_noid <- counts_df(data=Theoph, by=NULL, id=NULL, ret="dfrm")
+  expect_equal(dim(res_noid), c(1, 2))
+  expect_equal(res_noid$Nobs, nrow(Theoph))
+  expect_equal(res_noid$PERCobs, 100)
+
+  res_tbl <- capture.output(counts_df(data=Theoph, by=NULL, id="Subject", style=2, ret="tbl"))
+  expect_true(any(grepl("begin\\{longtable\\}", res_tbl)))
+})
+
 #----------------------------
 # Test session_table function
 test_that("session_table correctly gets the session information",{
